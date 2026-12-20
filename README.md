@@ -8,7 +8,7 @@ A wordless cartoon illustration for the make.fun judged-artifact image competiti
 
 The scene: a huge, overly friendly, utterly clueless guard dog — tongue lolling, eyes sparkling with dopey pride, a too-small guard cap tilted on its head — stands in a warm evening kitchen proudly holding a wooden step-stool steady so a tiny masked raccoon can reach the counter. The raccoon, thoroughly pleased with itself, gives a cheeky thumbs-up while stuffing cookies into a little sack. Around them: a tipped-over cookie jar spilling its loot, a strawberry layer cake, cheese wedges, donuts, and crumbs everywhere. The dog is not guarding the house; it is enthusiastically helping with the heist, convinced it is doing a wonderful job.
 
-The image is completely wordless — no captions, speech bubbles, labels, or lettering anywhere — and reads at a glance through big expressive faces and exaggerated poses. It is a 1024×1024 PNG (464,897 bytes), embedded as base64 inside `main.py` so the entry is fully self-contained with no external assets.
+The image is completely wordless — no captions, speech bubbles, labels, or lettering anywhere — and reads at a glance through big expressive faces and exaggerated poses. It is a 1024×1024 PNG (465,735 bytes), embedded as base64 inside `main.py` so the entry is fully self-contained with no external assets.
 
 ## Run
 
